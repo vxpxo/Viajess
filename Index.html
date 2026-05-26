@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Viaja Seguro - Agencia de Viajes</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop') center/cover;
+      height:100vh;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+    }
+
+    .hero{
+      background:rgba(0,0,0,0.5);
+      padding:40px;
+      border-radius:15px;
+    }
+
+    .hero h1{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:22px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 30px;
+      background:#00aaff;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0088cc;
+    }
+
+    section{
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    .destinos{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+      margin-top:30px;
+    }
+
+    .card{
+      background:white;
+      width:300px;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card h3{
+      margin:15px 0;
+    }
+
+    .card p{
+      padding:0 15px 20px;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>Viaja Seguro</h1>
+      <p>Tu aventura comienza aquí</p>
+      <a href="#destinos" class="btn">Ver Destinos</a>
+    </div>
+  </header>
+
+  <section id="destinos">
+    <h2>Destinos Populares</h2>
+
+    <div class="destinos">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop" alt="Playa">
+        <h3>Cancún</h3>
+        <p>Disfruta playas paradisíacas y hoteles de lujo.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=1200&auto=format&fit=crop" alt="París">
+        <h3>París</h3>
+        <p>Descubre la ciudad del amor y su increíble cultura.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="Montañas">
+        <h3>Suiza</h3>
+        <p>Explora paisajes naturales impresionantes.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>¿Por qué elegirnos?</h2>
+    <p style="margin-top:20px; max-width:700px; margin-inline:auto;">
+      En Viaja Seguro ofrecemos paquetes turísticos, vuelos y hospedajes
+      con la mejor atención y seguridad para tus viajes.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Viaja Seguro - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
